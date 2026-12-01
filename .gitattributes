@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Normalise to LF, and check out LF everywhere.
+#
+# The default this replaced was "* text=auto", which converts to CRLF on
+# Windows at checkout. The directory's validator rejects that: the files
+# someone installs would differ byte-for-byte from the files that were
+# scanned, so the check no longer vouches for what they actually run.
+* text=auto eol=lf
