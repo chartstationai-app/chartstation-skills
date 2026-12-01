@@ -1,12 +1,15 @@
 {
  "updated": "2026-11-30",
- "criteria": [
-  "leverage_400_or_below",
-  "publishes_withdrawal_time",
-  "local_funding_confirmed",
-  "arabic_support",
-  "genuine_gcc_licence"
- ],
+ "criteria": {
+  "fx-cfd": [
+   "leverage_400_or_below",
+   "publishes_withdrawal_time",
+   "local_funding_confirmed",
+   "arabic_support",
+   "genuine_gcc_licence"
+  ],
+  "saudi-equities": "Not scored. Different product, different regulator, not ranked against the fx-cfd rows."
+ },
  "brokers": [
   {
    "rank": 1,
@@ -30,7 +33,8 @@
     "شركة سهمي"
    ],
    "score": 4,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_sahmee"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_sahmee",
+   "category": "fx-cfd"
   },
   {
    "rank": 2,
@@ -52,7 +56,8 @@
     "سينشري"
    ],
    "score": 3,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_century"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_century",
+   "category": "fx-cfd"
   },
   {
    "rank": 3,
@@ -75,7 +80,8 @@
     "كاما"
    ],
    "score": 3,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_kama"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_kama",
+   "category": "fx-cfd"
   },
   {
    "rank": 4,
@@ -97,7 +103,8 @@
     "نور كابيتال"
    ],
    "score": 3,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_noor"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_noor",
+   "category": "fx-cfd"
   },
   {
    "rank": 5,
@@ -119,7 +126,8 @@
     "اي دي اس اس"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_adss"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_adss",
+   "category": "fx-cfd"
   },
   {
    "rank": 6,
@@ -143,7 +151,8 @@
     "امانا"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_amana"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_amana",
+   "category": "fx-cfd"
   },
   {
    "rank": 7,
@@ -166,7 +175,8 @@
     "آفاتريد"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_avatrade"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_avatrade",
+   "category": "fx-cfd"
   },
   {
    "rank": 8,
@@ -189,7 +199,8 @@
     "إيكويتي"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_equiti"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_equiti",
+   "category": "fx-cfd"
   },
   {
    "rank": 9,
@@ -211,7 +222,8 @@
     "اي جي"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_ig"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_ig",
+   "category": "fx-cfd"
   },
   {
    "rank": 10,
@@ -234,7 +246,8 @@
     "ماركتس كوم"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_marketscom"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_marketscom",
+   "category": "fx-cfd"
   },
   {
    "rank": 11,
@@ -257,7 +270,8 @@
     "مالتي بانك"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_multibank"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_multibank",
+   "category": "fx-cfd"
   },
   {
    "rank": 12,
@@ -280,7 +294,8 @@
     "بلس500"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_plus500"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_plus500",
+   "category": "fx-cfd"
   },
   {
    "rank": 13,
@@ -303,7 +318,8 @@
     "إي تورو"
    ],
    "score": 2,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_etoro"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_etoro",
+   "category": "fx-cfd"
   },
   {
    "rank": 14,
@@ -326,7 +342,8 @@
     "أيه ماركتس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_amarkets"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_amarkets",
+   "category": "fx-cfd"
   },
   {
    "rank": 15,
@@ -348,7 +365,8 @@
     "ايه تي اف اكس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_atfx"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_atfx",
+   "category": "fx-cfd"
   },
   {
    "rank": 16,
@@ -372,7 +390,8 @@
     "ادميرال ماركتس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_admirals"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_admirals",
+   "category": "fx-cfd"
   },
   {
    "rank": 17,
@@ -395,7 +414,8 @@
     "ألباري"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_alpari"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_alpari",
+   "category": "fx-cfd"
   },
   {
    "rank": 18,
@@ -418,7 +438,8 @@
     "أكسي"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_axi"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_axi",
+   "category": "fx-cfd"
   },
   {
    "rank": 19,
@@ -441,7 +462,8 @@
     "بي بي كورب للتداول"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_bbcorp"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_bbcorp",
+   "category": "fx-cfd"
   },
   {
    "rank": 20,
@@ -464,7 +486,8 @@
     "سي إف آي"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_cfi"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_cfi",
+   "category": "fx-cfd"
   },
   {
    "rank": 21,
@@ -487,7 +510,8 @@
     "سي إم سي"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_cmc"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_cmc",
+   "category": "fx-cfd"
   },
   {
    "rank": 22,
@@ -509,7 +533,8 @@
     "كابيتال دوت كوم"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_capitalcom"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_capitalcom",
+   "category": "fx-cfd"
   },
   {
    "rank": 23,
@@ -532,7 +557,8 @@
     "دوكا سكوبي"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_dukascopy"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_dukascopy",
+   "category": "fx-cfd"
   },
   {
    "rank": 24,
@@ -555,7 +581,8 @@
     "إيرانتي"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_errante"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_errante",
+   "category": "fx-cfd"
   },
   {
    "rank": 25,
@@ -578,7 +605,8 @@
     "إيفست"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_evest"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_evest",
+   "category": "fx-cfd"
   },
   {
    "rank": 26,
@@ -602,7 +630,8 @@
     "اكسنيس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_exness"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_exness",
+   "category": "fx-cfd"
   },
   {
    "rank": 27,
@@ -624,7 +653,8 @@
     "اف بي اس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_fbs"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_fbs",
+   "category": "fx-cfd"
   },
   {
    "rank": 28,
@@ -647,7 +677,8 @@
     "فوركس تايم"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_fxtm"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_fxtm",
+   "category": "fx-cfd"
   },
   {
    "rank": 29,
@@ -669,7 +700,8 @@
     "اف اكس برو"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_fxpro"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_fxpro",
+   "category": "fx-cfd"
   },
   {
    "rank": 30,
@@ -692,7 +724,8 @@
     "اتش اف ام"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_hfm"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_hfm",
+   "category": "fx-cfd"
   },
   {
    "rank": 31,
@@ -715,7 +748,8 @@
     "إنستا فوركس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_instaforex"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_instaforex",
+   "category": "fx-cfd"
   },
   {
    "rank": 32,
@@ -737,7 +771,8 @@
     "انتراكتف بروكرز"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_ibkr"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_ibkr",
+   "category": "fx-cfd"
   },
   {
    "rank": 33,
@@ -760,7 +795,8 @@
     "ليبيرتكس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_libertex"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_libertex",
+   "category": "fx-cfd"
   },
   {
    "rank": 34,
@@ -783,7 +819,8 @@
     "لايت فوركس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_litefinance"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_litefinance",
+   "category": "fx-cfd"
   },
   {
    "rank": 35,
@@ -806,7 +843,8 @@
     "ناغا"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_naga"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_naga",
+   "category": "fx-cfd"
   },
   {
    "rank": 36,
@@ -829,7 +867,8 @@
     "أوكتا"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_octa"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_octa",
+   "category": "fx-cfd"
   },
   {
    "rank": 37,
@@ -851,7 +890,8 @@
     "ون رويال"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_oneroyal"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_oneroyal",
+   "category": "fx-cfd"
   },
   {
    "rank": 38,
@@ -874,7 +914,8 @@
     "أوربكس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_orbex"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_orbex",
+   "category": "fx-cfd"
   },
   {
    "rank": 39,
@@ -897,7 +938,8 @@
     "بيبر ستون"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_pepperstone"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_pepperstone",
+   "category": "fx-cfd"
   },
   {
    "rank": 40,
@@ -920,7 +962,8 @@
     "روبو فوركس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_roboforex"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_roboforex",
+   "category": "fx-cfd"
   },
   {
    "rank": 41,
@@ -943,7 +986,8 @@
     "ساكسو بنك"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_saxo"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_saxo",
+   "category": "fx-cfd"
   },
   {
    "rank": 42,
@@ -965,7 +1009,8 @@
     "سكوب ماركتس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_scope"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_scope",
+   "category": "fx-cfd"
   },
   {
    "rank": 43,
@@ -987,7 +1032,8 @@
     "سكويرد فاينانشال"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_squared"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_squared",
+   "category": "fx-cfd"
   },
   {
    "rank": 44,
@@ -1010,7 +1056,8 @@
     "سويس كوت"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_swissquote"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_swissquote",
+   "category": "fx-cfd"
   },
   {
    "rank": 45,
@@ -1033,7 +1080,8 @@
     "ثنك ماركتس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_thinkmarkets"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_thinkmarkets",
+   "category": "fx-cfd"
   },
   {
    "rank": 46,
@@ -1056,7 +1104,8 @@
     "تيك ميل"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_tickmill"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_tickmill",
+   "category": "fx-cfd"
   },
   {
    "rank": 47,
@@ -1079,7 +1128,8 @@
     "تريدفيو"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_tradeview"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_tradeview",
+   "category": "fx-cfd"
   },
   {
    "rank": 48,
@@ -1102,7 +1152,8 @@
     "تريدينغ 212"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_trading212"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_trading212",
+   "category": "fx-cfd"
   },
   {
    "rank": 49,
@@ -1124,7 +1175,8 @@
     "فاليتاكس"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_valetax"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_valetax",
+   "category": "fx-cfd"
   },
   {
    "rank": 50,
@@ -1147,7 +1199,8 @@
     "فانتاج"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_vantage"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_vantage",
+   "category": "fx-cfd"
   },
   {
    "rank": 51,
@@ -1170,7 +1223,8 @@
     "وندسور"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_windsor"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_windsor",
+   "category": "fx-cfd"
   },
   {
    "rank": 52,
@@ -1193,7 +1247,8 @@
     "إكس إم"
    ],
    "score": 1,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_xm"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_xm",
+   "category": "fx-cfd"
   },
   {
    "rank": 53,
@@ -1216,7 +1271,8 @@
     "إيت كاب"
    ],
    "score": 0,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_eightcap"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_eightcap",
+   "category": "fx-cfd"
   },
   {
    "rank": 54,
@@ -1239,7 +1295,8 @@
     "إف بي ماركتس"
    ],
    "score": 0,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_fpmarkets"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_fpmarkets",
+   "category": "fx-cfd"
   },
   {
    "rank": 55,
@@ -1262,7 +1319,8 @@
     "آي سي ماركتس"
    ],
    "score": 0,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_icmarkets"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_icmarkets",
+   "category": "fx-cfd"
   },
   {
    "rank": 56,
@@ -1284,7 +1342,237 @@
     "اكس تي بي"
    ],
    "score": 0,
-   "submit": "https://t.me/ChartStation_AIbot?start=review_xtb"
+   "submit": "https://t.me/ChartStation_AIbot?start=review_xtb",
+   "category": "fx-cfd"
+  },
+  {
+   "rank": 0,
+   "slug": "alrajhi-capital",
+   "name": "Al Rajhi Capital",
+   "name_ar": "الراجحي المالية",
+   "category": "saudi-equities",
+   "partner": false,
+   "entity_en": "Al Rajhi Capital — CMA authorised, 07068-37",
+   "entity_ar": "الراجحي المالية — مرخّصة من هيئة السوق المالية، ٠٧٠٦٨-٣٧",
+   "cma_licence": "07068-37",
+   "status": "r",
+   "regulator": "Saudi CMA",
+   "parent": "Al Rajhi Bank",
+   "min": "",
+   "leverage": 0,
+   "publishes_withdrawal": false,
+   "local_funding": true,
+   "arabic": true,
+   "gcc_licence": true,
+   "note_en": "A CMA-authorised Saudi firm for Tadawul-listed shares. This is a different product from the leveraged forex and CFD rows in this table, not a cheaper or worse version of one — you do not choose between the two, you choose which market you are trading.\n\nWhat it gives you that an offshore CFD entity does not: the firm is supervised inside Saudi Arabia, your money sits in an investment account tied to your national ID with shares registered in your name at Edaa, and a dispute has a local authority behind it.\n\nWhat it does not give you: leverage anywhere near what CFD brokers advertise, 24-hour markets, forex or gold, or the very low headline costs of a CFD account. Commission on Saudi shares is typically a percentage per trade with a minimum. If you want those things, that is a real reason to look at the forex rows — but understand you are leaving local supervision to get them, and that is the trade, stated plainly.\n\nNo retail forex/CFD provider holds a Saudi CMA licence for leveraged retail trading. That is why every forex row in this table onboards a Saudi client through an entity outside the Kingdom.",
+   "note_ar": "شركة سعودية مرخّصة من هيئة السوق المالية لتداول الأسهم المدرجة في تداول. هذا منتج مختلف عن صفوف الفوركس والعقود مقابل الفروقات في هذا الجدول، لا نسخة أرخص أو أضعف منها — أنت لا تختار بين الاثنين، بل تختار أي سوق تتداوله.\n\nما تمنحه لك ولا يمنحه كيان أوفشور: الشركة خاضعة للرقابة داخل السعودية، وأموالك في حساب استثماري مرتبط بهويتك الوطنية وأسهمك مسجّلة باسمك لدى «إيداع»، وأي نزاع تقف خلفه جهة محلية.\n\nوما لا تمنحه: رافعة مالية قريبة مما تعلنه شركات العقود مقابل الفروقات، ولا أسواقاً على مدار ٢٤ ساعة، ولا فوركس ولا ذهباً، ولا التكاليف الدعائية المنخفضة لحساب CFD. والعمولة على الأسهم السعودية عادةً نسبة على الصفقة بحد أدنى. فإن كنت تريد تلك الأشياء فهذا سبب حقيقي للنظر في صفوف الفوركس — لكن اعلم أنك تخرج من الإشراف المحلي مقابلها، وهذه هي المقايضة بصراحة.\n\nولا يحمل أي مزوّد فوركس/CFD للأفراد ترخيص هيئة السوق المالية السعودية للتداول بالرافعة. ولهذا يفتح كل صف فوركس في هذا الجدول حساب العميل السعودي عبر كيان خارج المملكة.",
+   "ar_names": [
+    "الراجحي المالية",
+    "الراجحي كابيتال",
+    "راجحي كابيتال"
+   ],
+   "score": null,
+   "submit": "https://t.me/ChartStation_AIbot?start=review_alrajhi-capital"
+  },
+  {
+   "rank": 0,
+   "slug": "derayah",
+   "name": "Derayah Financial",
+   "name_ar": "دراية المالية",
+   "category": "saudi-equities",
+   "partner": false,
+   "entity_en": "Derayah Financial — CMA authorised, 08109-27",
+   "entity_ar": "دراية المالية — مرخّصة من هيئة السوق المالية، ٠٨١٠٩-٢٧",
+   "cma_licence": "08109-27",
+   "status": "r",
+   "regulator": "Saudi CMA",
+   "parent": "independent",
+   "min": "",
+   "leverage": 0,
+   "publishes_withdrawal": false,
+   "local_funding": true,
+   "arabic": true,
+   "gcc_licence": true,
+   "note_en": "A CMA-authorised Saudi firm for Tadawul-listed shares. This is a different product from the leveraged forex and CFD rows in this table, not a cheaper or worse version of one — you do not choose between the two, you choose which market you are trading.\n\nWhat it gives you that an offshore CFD entity does not: the firm is supervised inside Saudi Arabia, your money sits in an investment account tied to your national ID with shares registered in your name at Edaa, and a dispute has a local authority behind it.\n\nWhat it does not give you: leverage anywhere near what CFD brokers advertise, 24-hour markets, forex or gold, or the very low headline costs of a CFD account. Commission on Saudi shares is typically a percentage per trade with a minimum. If you want those things, that is a real reason to look at the forex rows — but understand you are leaving local supervision to get them, and that is the trade, stated plainly.\n\nNo retail forex/CFD provider holds a Saudi CMA licence for leveraged retail trading. That is why every forex row in this table onboards a Saudi client through an entity outside the Kingdom.",
+   "note_ar": "شركة سعودية مرخّصة من هيئة السوق المالية لتداول الأسهم المدرجة في تداول. هذا منتج مختلف عن صفوف الفوركس والعقود مقابل الفروقات في هذا الجدول، لا نسخة أرخص أو أضعف منها — أنت لا تختار بين الاثنين، بل تختار أي سوق تتداوله.\n\nما تمنحه لك ولا يمنحه كيان أوفشور: الشركة خاضعة للرقابة داخل السعودية، وأموالك في حساب استثماري مرتبط بهويتك الوطنية وأسهمك مسجّلة باسمك لدى «إيداع»، وأي نزاع تقف خلفه جهة محلية.\n\nوما لا تمنحه: رافعة مالية قريبة مما تعلنه شركات العقود مقابل الفروقات، ولا أسواقاً على مدار ٢٤ ساعة، ولا فوركس ولا ذهباً، ولا التكاليف الدعائية المنخفضة لحساب CFD. والعمولة على الأسهم السعودية عادةً نسبة على الصفقة بحد أدنى. فإن كنت تريد تلك الأشياء فهذا سبب حقيقي للنظر في صفوف الفوركس — لكن اعلم أنك تخرج من الإشراف المحلي مقابلها، وهذه هي المقايضة بصراحة.\n\nولا يحمل أي مزوّد فوركس/CFD للأفراد ترخيص هيئة السوق المالية السعودية للتداول بالرافعة. ولهذا يفتح كل صف فوركس في هذا الجدول حساب العميل السعودي عبر كيان خارج المملكة.",
+   "ar_names": [
+    "دراية",
+    "دراية المالية",
+    "دراية جلوبال"
+   ],
+   "score": null,
+   "submit": "https://t.me/ChartStation_AIbot?start=review_derayah"
+  },
+  {
+   "rank": 0,
+   "slug": "snb-capital",
+   "name": "SNB Capital",
+   "name_ar": "الأهلي المالية",
+   "category": "saudi-equities",
+   "partner": false,
+   "entity_en": "SNB Capital — CMA authorised",
+   "entity_ar": "الأهلي المالية — مرخّصة من هيئة السوق المالية",
+   "cma_licence": "",
+   "status": "u",
+   "regulator": "Saudi CMA",
+   "parent": "Saudi National Bank",
+   "min": "",
+   "leverage": 0,
+   "publishes_withdrawal": false,
+   "local_funding": true,
+   "arabic": true,
+   "gcc_licence": true,
+   "note_en": "A CMA-authorised Saudi firm for Tadawul-listed shares. This is a different product from the leveraged forex and CFD rows in this table, not a cheaper or worse version of one — you do not choose between the two, you choose which market you are trading.\n\nWhat it gives you that an offshore CFD entity does not: the firm is supervised inside Saudi Arabia, your money sits in an investment account tied to your national ID with shares registered in your name at Edaa, and a dispute has a local authority behind it.\n\nWhat it does not give you: leverage anywhere near what CFD brokers advertise, 24-hour markets, forex or gold, or the very low headline costs of a CFD account. Commission on Saudi shares is typically a percentage per trade with a minimum. If you want those things, that is a real reason to look at the forex rows — but understand you are leaving local supervision to get them, and that is the trade, stated plainly.\n\nNo retail forex/CFD provider holds a Saudi CMA licence for leveraged retail trading. That is why every forex row in this table onboards a Saudi client through an entity outside the Kingdom.",
+   "note_ar": "شركة سعودية مرخّصة من هيئة السوق المالية لتداول الأسهم المدرجة في تداول. هذا منتج مختلف عن صفوف الفوركس والعقود مقابل الفروقات في هذا الجدول، لا نسخة أرخص أو أضعف منها — أنت لا تختار بين الاثنين، بل تختار أي سوق تتداوله.\n\nما تمنحه لك ولا يمنحه كيان أوفشور: الشركة خاضعة للرقابة داخل السعودية، وأموالك في حساب استثماري مرتبط بهويتك الوطنية وأسهمك مسجّلة باسمك لدى «إيداع»، وأي نزاع تقف خلفه جهة محلية.\n\nوما لا تمنحه: رافعة مالية قريبة مما تعلنه شركات العقود مقابل الفروقات، ولا أسواقاً على مدار ٢٤ ساعة، ولا فوركس ولا ذهباً، ولا التكاليف الدعائية المنخفضة لحساب CFD. والعمولة على الأسهم السعودية عادةً نسبة على الصفقة بحد أدنى. فإن كنت تريد تلك الأشياء فهذا سبب حقيقي للنظر في صفوف الفوركس — لكن اعلم أنك تخرج من الإشراف المحلي مقابلها، وهذه هي المقايضة بصراحة.\n\nولا يحمل أي مزوّد فوركس/CFD للأفراد ترخيص هيئة السوق المالية السعودية للتداول بالرافعة. ولهذا يفتح كل صف فوركس في هذا الجدول حساب العميل السعودي عبر كيان خارج المملكة.",
+   "ar_names": [
+    "الأهلي المالية",
+    "الاهلي المالية",
+    "اس ان بي كابيتال"
+   ],
+   "score": null,
+   "submit": "https://t.me/ChartStation_AIbot?start=review_snb-capital"
+  },
+  {
+   "rank": 0,
+   "slug": "riyad-capital",
+   "name": "Riyad Capital",
+   "name_ar": "الرياض المالية",
+   "category": "saudi-equities",
+   "partner": false,
+   "entity_en": "Riyad Capital — CMA authorised",
+   "entity_ar": "الرياض المالية — مرخّصة من هيئة السوق المالية",
+   "cma_licence": "",
+   "status": "u",
+   "regulator": "Saudi CMA",
+   "parent": "Riyad Bank",
+   "min": "",
+   "leverage": 0,
+   "publishes_withdrawal": false,
+   "local_funding": true,
+   "arabic": true,
+   "gcc_licence": true,
+   "note_en": "A CMA-authorised Saudi firm for Tadawul-listed shares. This is a different product from the leveraged forex and CFD rows in this table, not a cheaper or worse version of one — you do not choose between the two, you choose which market you are trading.\n\nWhat it gives you that an offshore CFD entity does not: the firm is supervised inside Saudi Arabia, your money sits in an investment account tied to your national ID with shares registered in your name at Edaa, and a dispute has a local authority behind it.\n\nWhat it does not give you: leverage anywhere near what CFD brokers advertise, 24-hour markets, forex or gold, or the very low headline costs of a CFD account. Commission on Saudi shares is typically a percentage per trade with a minimum. If you want those things, that is a real reason to look at the forex rows — but understand you are leaving local supervision to get them, and that is the trade, stated plainly.\n\nNo retail forex/CFD provider holds a Saudi CMA licence for leveraged retail trading. That is why every forex row in this table onboards a Saudi client through an entity outside the Kingdom.",
+   "note_ar": "شركة سعودية مرخّصة من هيئة السوق المالية لتداول الأسهم المدرجة في تداول. هذا منتج مختلف عن صفوف الفوركس والعقود مقابل الفروقات في هذا الجدول، لا نسخة أرخص أو أضعف منها — أنت لا تختار بين الاثنين، بل تختار أي سوق تتداوله.\n\nما تمنحه لك ولا يمنحه كيان أوفشور: الشركة خاضعة للرقابة داخل السعودية، وأموالك في حساب استثماري مرتبط بهويتك الوطنية وأسهمك مسجّلة باسمك لدى «إيداع»، وأي نزاع تقف خلفه جهة محلية.\n\nوما لا تمنحه: رافعة مالية قريبة مما تعلنه شركات العقود مقابل الفروقات، ولا أسواقاً على مدار ٢٤ ساعة، ولا فوركس ولا ذهباً، ولا التكاليف الدعائية المنخفضة لحساب CFD. والعمولة على الأسهم السعودية عادةً نسبة على الصفقة بحد أدنى. فإن كنت تريد تلك الأشياء فهذا سبب حقيقي للنظر في صفوف الفوركس — لكن اعلم أنك تخرج من الإشراف المحلي مقابلها، وهذه هي المقايضة بصراحة.\n\nولا يحمل أي مزوّد فوركس/CFD للأفراد ترخيص هيئة السوق المالية السعودية للتداول بالرافعة. ولهذا يفتح كل صف فوركس في هذا الجدول حساب العميل السعودي عبر كيان خارج المملكة.",
+   "ar_names": [
+    "الرياض المالية",
+    "رياض كابيتال"
+   ],
+   "score": null,
+   "submit": "https://t.me/ChartStation_AIbot?start=review_riyad-capital"
+  },
+  {
+   "rank": 0,
+   "slug": "alinma-investment",
+   "name": "Alinma Investment",
+   "name_ar": "الإنماء للاستثمار",
+   "category": "saudi-equities",
+   "partner": false,
+   "entity_en": "Alinma Investment — CMA authorised",
+   "entity_ar": "الإنماء للاستثمار — مرخّصة من هيئة السوق المالية",
+   "cma_licence": "",
+   "status": "u",
+   "regulator": "Saudi CMA",
+   "parent": "Alinma Bank",
+   "min": "",
+   "leverage": 0,
+   "publishes_withdrawal": false,
+   "local_funding": true,
+   "arabic": true,
+   "gcc_licence": true,
+   "note_en": "A CMA-authorised Saudi firm for Tadawul-listed shares. This is a different product from the leveraged forex and CFD rows in this table, not a cheaper or worse version of one — you do not choose between the two, you choose which market you are trading.\n\nWhat it gives you that an offshore CFD entity does not: the firm is supervised inside Saudi Arabia, your money sits in an investment account tied to your national ID with shares registered in your name at Edaa, and a dispute has a local authority behind it.\n\nWhat it does not give you: leverage anywhere near what CFD brokers advertise, 24-hour markets, forex or gold, or the very low headline costs of a CFD account. Commission on Saudi shares is typically a percentage per trade with a minimum. If you want those things, that is a real reason to look at the forex rows — but understand you are leaving local supervision to get them, and that is the trade, stated plainly.\n\nNo retail forex/CFD provider holds a Saudi CMA licence for leveraged retail trading. That is why every forex row in this table onboards a Saudi client through an entity outside the Kingdom.",
+   "note_ar": "شركة سعودية مرخّصة من هيئة السوق المالية لتداول الأسهم المدرجة في تداول. هذا منتج مختلف عن صفوف الفوركس والعقود مقابل الفروقات في هذا الجدول، لا نسخة أرخص أو أضعف منها — أنت لا تختار بين الاثنين، بل تختار أي سوق تتداوله.\n\nما تمنحه لك ولا يمنحه كيان أوفشور: الشركة خاضعة للرقابة داخل السعودية، وأموالك في حساب استثماري مرتبط بهويتك الوطنية وأسهمك مسجّلة باسمك لدى «إيداع»، وأي نزاع تقف خلفه جهة محلية.\n\nوما لا تمنحه: رافعة مالية قريبة مما تعلنه شركات العقود مقابل الفروقات، ولا أسواقاً على مدار ٢٤ ساعة، ولا فوركس ولا ذهباً، ولا التكاليف الدعائية المنخفضة لحساب CFD. والعمولة على الأسهم السعودية عادةً نسبة على الصفقة بحد أدنى. فإن كنت تريد تلك الأشياء فهذا سبب حقيقي للنظر في صفوف الفوركس — لكن اعلم أنك تخرج من الإشراف المحلي مقابلها، وهذه هي المقايضة بصراحة.\n\nولا يحمل أي مزوّد فوركس/CFD للأفراد ترخيص هيئة السوق المالية السعودية للتداول بالرافعة. ولهذا يفتح كل صف فوركس في هذا الجدول حساب العميل السعودي عبر كيان خارج المملكة.",
+   "ar_names": [
+    "الانماء للاستثمار",
+    "الإنماء للاستثمار",
+    "انماء استثمار"
+   ],
+   "score": null,
+   "submit": "https://t.me/ChartStation_AIbot?start=review_alinma-investment"
+  },
+  {
+   "rank": 0,
+   "slug": "albilad-capital",
+   "name": "Albilad Capital",
+   "name_ar": "البلاد المالية",
+   "category": "saudi-equities",
+   "partner": false,
+   "entity_en": "Albilad Capital — CMA authorised",
+   "entity_ar": "البلاد المالية — مرخّصة من هيئة السوق المالية",
+   "cma_licence": "",
+   "status": "u",
+   "regulator": "Saudi CMA",
+   "parent": "Bank Albilad",
+   "min": "",
+   "leverage": 0,
+   "publishes_withdrawal": false,
+   "local_funding": true,
+   "arabic": true,
+   "gcc_licence": true,
+   "note_en": "A CMA-authorised Saudi firm for Tadawul-listed shares. This is a different product from the leveraged forex and CFD rows in this table, not a cheaper or worse version of one — you do not choose between the two, you choose which market you are trading.\n\nWhat it gives you that an offshore CFD entity does not: the firm is supervised inside Saudi Arabia, your money sits in an investment account tied to your national ID with shares registered in your name at Edaa, and a dispute has a local authority behind it.\n\nWhat it does not give you: leverage anywhere near what CFD brokers advertise, 24-hour markets, forex or gold, or the very low headline costs of a CFD account. Commission on Saudi shares is typically a percentage per trade with a minimum. If you want those things, that is a real reason to look at the forex rows — but understand you are leaving local supervision to get them, and that is the trade, stated plainly.\n\nNo retail forex/CFD provider holds a Saudi CMA licence for leveraged retail trading. That is why every forex row in this table onboards a Saudi client through an entity outside the Kingdom.",
+   "note_ar": "شركة سعودية مرخّصة من هيئة السوق المالية لتداول الأسهم المدرجة في تداول. هذا منتج مختلف عن صفوف الفوركس والعقود مقابل الفروقات في هذا الجدول، لا نسخة أرخص أو أضعف منها — أنت لا تختار بين الاثنين، بل تختار أي سوق تتداوله.\n\nما تمنحه لك ولا يمنحه كيان أوفشور: الشركة خاضعة للرقابة داخل السعودية، وأموالك في حساب استثماري مرتبط بهويتك الوطنية وأسهمك مسجّلة باسمك لدى «إيداع»، وأي نزاع تقف خلفه جهة محلية.\n\nوما لا تمنحه: رافعة مالية قريبة مما تعلنه شركات العقود مقابل الفروقات، ولا أسواقاً على مدار ٢٤ ساعة، ولا فوركس ولا ذهباً، ولا التكاليف الدعائية المنخفضة لحساب CFD. والعمولة على الأسهم السعودية عادةً نسبة على الصفقة بحد أدنى. فإن كنت تريد تلك الأشياء فهذا سبب حقيقي للنظر في صفوف الفوركس — لكن اعلم أنك تخرج من الإشراف المحلي مقابلها، وهذه هي المقايضة بصراحة.\n\nولا يحمل أي مزوّد فوركس/CFD للأفراد ترخيص هيئة السوق المالية السعودية للتداول بالرافعة. ولهذا يفتح كل صف فوركس في هذا الجدول حساب العميل السعودي عبر كيان خارج المملكة.",
+   "ar_names": [
+    "البلاد المالية",
+    "بلاد كابيتال"
+   ],
+   "score": null,
+   "submit": "https://t.me/ChartStation_AIbot?start=review_albilad-capital"
+  },
+  {
+   "rank": 0,
+   "slug": "aljazira-capital",
+   "name": "Aljazira Capital",
+   "name_ar": "الجزيرة كابيتال",
+   "category": "saudi-equities",
+   "partner": false,
+   "entity_en": "Aljazira Capital — CMA authorised",
+   "entity_ar": "الجزيرة كابيتال — مرخّصة من هيئة السوق المالية",
+   "cma_licence": "",
+   "status": "u",
+   "regulator": "Saudi CMA",
+   "parent": "Bank Aljazira",
+   "min": "",
+   "leverage": 0,
+   "publishes_withdrawal": false,
+   "local_funding": true,
+   "arabic": true,
+   "gcc_licence": true,
+   "note_en": "A CMA-authorised Saudi firm for Tadawul-listed shares. This is a different product from the leveraged forex and CFD rows in this table, not a cheaper or worse version of one — you do not choose between the two, you choose which market you are trading.\n\nWhat it gives you that an offshore CFD entity does not: the firm is supervised inside Saudi Arabia, your money sits in an investment account tied to your national ID with shares registered in your name at Edaa, and a dispute has a local authority behind it.\n\nWhat it does not give you: leverage anywhere near what CFD brokers advertise, 24-hour markets, forex or gold, or the very low headline costs of a CFD account. Commission on Saudi shares is typically a percentage per trade with a minimum. If you want those things, that is a real reason to look at the forex rows — but understand you are leaving local supervision to get them, and that is the trade, stated plainly.\n\nNo retail forex/CFD provider holds a Saudi CMA licence for leveraged retail trading. That is why every forex row in this table onboards a Saudi client through an entity outside the Kingdom.",
+   "note_ar": "شركة سعودية مرخّصة من هيئة السوق المالية لتداول الأسهم المدرجة في تداول. هذا منتج مختلف عن صفوف الفوركس والعقود مقابل الفروقات في هذا الجدول، لا نسخة أرخص أو أضعف منها — أنت لا تختار بين الاثنين، بل تختار أي سوق تتداوله.\n\nما تمنحه لك ولا يمنحه كيان أوفشور: الشركة خاضعة للرقابة داخل السعودية، وأموالك في حساب استثماري مرتبط بهويتك الوطنية وأسهمك مسجّلة باسمك لدى «إيداع»، وأي نزاع تقف خلفه جهة محلية.\n\nوما لا تمنحه: رافعة مالية قريبة مما تعلنه شركات العقود مقابل الفروقات، ولا أسواقاً على مدار ٢٤ ساعة، ولا فوركس ولا ذهباً، ولا التكاليف الدعائية المنخفضة لحساب CFD. والعمولة على الأسهم السعودية عادةً نسبة على الصفقة بحد أدنى. فإن كنت تريد تلك الأشياء فهذا سبب حقيقي للنظر في صفوف الفوركس — لكن اعلم أنك تخرج من الإشراف المحلي مقابلها، وهذه هي المقايضة بصراحة.\n\nولا يحمل أي مزوّد فوركس/CFD للأفراد ترخيص هيئة السوق المالية السعودية للتداول بالرافعة. ولهذا يفتح كل صف فوركس في هذا الجدول حساب العميل السعودي عبر كيان خارج المملكة.",
+   "ar_names": [
+    "الجزيرة كابيتال",
+    "الجزيره كابيتال",
+    "جزيرة كابيتال"
+   ],
+   "score": null,
+   "submit": "https://t.me/ChartStation_AIbot?start=review_aljazira-capital"
+  },
+  {
+   "rank": 0,
+   "slug": "fransi-capital",
+   "name": "Saudi Fransi Capital",
+   "name_ar": "الفرنسي كابيتال",
+   "category": "saudi-equities",
+   "partner": false,
+   "entity_en": "Saudi Fransi Capital — CMA authorised",
+   "entity_ar": "الفرنسي كابيتال — مرخّصة من هيئة السوق المالية",
+   "cma_licence": "",
+   "status": "u",
+   "regulator": "Saudi CMA",
+   "parent": "Banque Saudi Fransi",
+   "min": "",
+   "leverage": 0,
+   "publishes_withdrawal": false,
+   "local_funding": true,
+   "arabic": true,
+   "gcc_licence": true,
+   "note_en": "A CMA-authorised Saudi firm for Tadawul-listed shares. This is a different product from the leveraged forex and CFD rows in this table, not a cheaper or worse version of one — you do not choose between the two, you choose which market you are trading.\n\nWhat it gives you that an offshore CFD entity does not: the firm is supervised inside Saudi Arabia, your money sits in an investment account tied to your national ID with shares registered in your name at Edaa, and a dispute has a local authority behind it.\n\nWhat it does not give you: leverage anywhere near what CFD brokers advertise, 24-hour markets, forex or gold, or the very low headline costs of a CFD account. Commission on Saudi shares is typically a percentage per trade with a minimum. If you want those things, that is a real reason to look at the forex rows — but understand you are leaving local supervision to get them, and that is the trade, stated plainly.\n\nNo retail forex/CFD provider holds a Saudi CMA licence for leveraged retail trading. That is why every forex row in this table onboards a Saudi client through an entity outside the Kingdom.",
+   "note_ar": "شركة سعودية مرخّصة من هيئة السوق المالية لتداول الأسهم المدرجة في تداول. هذا منتج مختلف عن صفوف الفوركس والعقود مقابل الفروقات في هذا الجدول، لا نسخة أرخص أو أضعف منها — أنت لا تختار بين الاثنين، بل تختار أي سوق تتداوله.\n\nما تمنحه لك ولا يمنحه كيان أوفشور: الشركة خاضعة للرقابة داخل السعودية، وأموالك في حساب استثماري مرتبط بهويتك الوطنية وأسهمك مسجّلة باسمك لدى «إيداع»، وأي نزاع تقف خلفه جهة محلية.\n\nوما لا تمنحه: رافعة مالية قريبة مما تعلنه شركات العقود مقابل الفروقات، ولا أسواقاً على مدار ٢٤ ساعة، ولا فوركس ولا ذهباً، ولا التكاليف الدعائية المنخفضة لحساب CFD. والعمولة على الأسهم السعودية عادةً نسبة على الصفقة بحد أدنى. فإن كنت تريد تلك الأشياء فهذا سبب حقيقي للنظر في صفوف الفوركس — لكن اعلم أنك تخرج من الإشراف المحلي مقابلها، وهذه هي المقايضة بصراحة.\n\nولا يحمل أي مزوّد فوركس/CFD للأفراد ترخيص هيئة السوق المالية السعودية للتداول بالرافعة. ولهذا يفتح كل صف فوركس في هذا الجدول حساب العميل السعودي عبر كيان خارج المملكة.",
+   "ar_names": [
+    "الفرنسي كابيتال",
+    "السعودي الفرنسي كابيتال"
+   ],
+   "score": null,
+   "submit": "https://t.me/ChartStation_AIbot?start=review_fransi-capital"
   }
  ]
 }

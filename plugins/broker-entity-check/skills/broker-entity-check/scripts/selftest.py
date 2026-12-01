@@ -29,6 +29,13 @@ CASES = [
     ("kama capital",                  "Kama Capital"),
     ("bbcorp",                        "BBCorp"),
 
+    # Saudi equity rows, found by English and Arabic name
+    ("derayah",                       "Derayah Financial"),
+    ("دراية",                         "Derayah Financial"),
+    ("الراجحي المالية",               "Al Rajhi Capital"),
+    ("snb capital",                   "SNB Capital"),
+    ("الأهلي المالية",                "SNB Capital"),
+
     # Arabic spellings and orthography folding
     ("اكسنس",                         "Exness"),
     ("إكسنس",                         "Exness"),          # hamza
@@ -74,8 +81,43 @@ def main():
             failures += 1
             print(f"  FAIL  own name not findable: {b['name']!r}")
 
-    print(f"\n{len(CASES)} cases + {len(rows)} name round-trips · "
-          f"{failures} failure(s)")
+    # The two categories must stay apart. A Saudi equity firm scored out of
+    # 5 and ranked against a CFD broker invents a contest the reader is not
+    # in, and a licence number we never read on a register must not be
+    # printed as though we had.
+    fx = [b for b in rows if b.get("category", "fx-cfd") == "fx-cfd"]
+    sa = [b for b in rows if b.get("category") == "saudi-equities"]
+    cat_checks = [
+        ("the fx rows are all still there", len(fx) == 56),
+        ("Saudi equity rows exist", len(sa) >= 8),
+        ("no Saudi row carries a score", all(b.get("score") is None for b in sa)),
+        ("no Saudi row carries a rank", all(not b.get("rank") for b in sa)),
+        ("fx ranking is untouched by the new rows",
+         sorted(b["rank"] for b in fx) == list(range(1, len(fx) + 1))),
+        ("--top ranks only fx rows",
+         all(b.get("category", "fx-cfd") == "fx-cfd"
+             for b in sorted(fx, key=lambda r: r["rank"])[:5])),
+        ("every Saudi row says which regulator",
+         all(b.get("regulator") == "Saudi CMA" for b in sa)),
+        ("a Saudi row without a licence number says so rather than inventing one",
+         all(("not established" in lookup.card(b, {"brokers": rows}))
+             for b in sa if not b.get("cma_licence"))),
+        ("a Saudi card never prints a score or a /5",
+         all("/5" not in lookup.card(b, {"brokers": rows}) for b in sa)),
+        ("neither category is called weak or inferior",
+         not any(w in (b.get("note_en", "") + b.get("note_ar", "")).lower()
+                 for b in sa
+                 for w in ("weak", "inferior", "not competitive", "ضعيف"))),
+    ]
+    for label, cond in cat_checks:
+        if cond:
+            print(f"  ok    {label}")
+        else:
+            failures += 1
+            print(f"  FAIL  {label}")
+
+    print(f"\n{len(CASES)} cases + {len(rows)} name round-trips + "
+          f"{len(cat_checks)} category checks · {failures} failure(s)")
     return 1 if failures else 0
 
 

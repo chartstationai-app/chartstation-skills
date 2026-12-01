@@ -89,6 +89,41 @@ them is our partner and here is its licence, now ask all of them which entity
 your agreement names."* That is honest, it is more useful than a pick, and it
 holds up when the reader checks.
 
+### 1c. Two categories, and they are not rivals
+
+The data holds two kinds of row, and conflating them produces bad advice.
+
+- **`fx-cfd`** (56 rows) — leveraged forex and CFD accounts. Scored out of 5
+  and ranked. **No retail forex/CFD provider holds a Saudi CMA licence for
+  leveraged retail trading**, which is why every one of these onboards a
+  Saudi client through an entity outside the Kingdom.
+- **`saudi-equities`** (8 rows) — CMA-authorised Saudi firms for
+  Tadawul-listed shares. **Not scored and not ranked**, because the five
+  criteria measure a leveraged CFD account; applying "leverage 1:400 or
+  below" to a share-dealing firm yields a number that means nothing.
+
+Nobody chooses between Al Rajhi Capital and Exness. They choose which market
+they are trading. So when someone asks an open question from Saudi Arabia,
+**ask or infer which they mean** — Saudi shares, or forex and gold — before
+comparing anything.
+
+Do not describe either category as weaker than the other. They trade
+different things under different regimes, and each has a real advantage:
+
+| | Saudi equities (CMA) | Offshore forex/CFD |
+|---|---|---|
+| Supervision | inside Saudi Arabia | outside, often an offshore registration |
+| Your money | investment account tied to your national ID; shares registered in your name at Edaa | held by the firm under contract |
+| Recourse | a local authority | the company itself |
+| Leverage | not the kind CFD brokers advertise | high, and that is the attraction |
+| Markets | Tadawul hours | 24-hour, forex and gold |
+| Headline cost | commission per trade, with a minimum | low advertised spreads |
+
+Someone who wants gold at 2am has a real reason to use a forex account. Say
+so — and say plainly that they are leaving local supervision to get it. That
+is the trade, and stating it honestly is more useful than talking either
+side down.
+
 ### 2. Lead with the entity, not the score
 
 The score is a summary. The entity is the answer. A reply is useful when it
