@@ -1,10 +1,42 @@
 # Broker index
 
-64 brokers · data updated 2026-11-30
+64 firms · data updated 2026-11-30
 
 Find the row first, then read `brokers/<slug>.md` for the full card.
-Match on any spelling in **Also typed as** — readers write Arabic
-names many ways (أ/إ/ا, ى/ي, ة/ه all vary by keyboard and habit).
+
+## The five criteria the forex score is built from
+
+One point each, nothing else counts, and nothing is for sale:
+
+| # | Criterion | Earns the point when |
+|---|---|---|
+| 1 | Leverage | retail leverage is **published** and is **1:400 or below**. An unknown figure earns nothing — a blank is not a low number. |
+| 2 | Withdrawal | a processing **time** is published, as a figure, not "as fast as possible". |
+| 3 | Local funding | deposit and withdrawal in the reader's own country is confirmed. |
+| 4 | Arabic | genuine Arabic support, not machine translation. |
+| 5 | Gulf licence | a real regional licence held by an entity that is not routing clients offshore. |
+
+So the score measures **what can be checked**, not how good a firm is.
+Nobody consulting a table knows that about a stranger's situation.
+
+## Matching a name the reader typed
+
+Before comparing, normalise **both** sides:
+
+1. lower-case, and strip punctuation and tatweel (ـ) and harakat
+2. fold the alef forms **أ إ آ ٱ → ا**
+3. fold **ى → ي** and **ة → ه**
+
+Then match on whole words. The **Also typed as** column lists common
+spellings, but it is a help, not the rule — apply the folding above so a
+spelling nobody thought to list still matches.
+
+**Match whole words, never fragments.** Several names are two or three
+letters — `IG`, `XM`, `FBS`, `CFI`, `CMC`, `AXI`, `HFM`, `XTB`, `ADSS`,
+`NAGA`, `OCTA`, `SAXO`, `KAMA`, `NOOR`, `IBKR`, `FXTM` — and they hide
+inside ordinary words. *"Which broker is right for me"* names no broker,
+though `IG` sits inside "r**ig**ht"; *"this signal provider"* names none
+either.
 
 **If two rows could match, or none clearly does, say you do not have
 that broker.** Do not pick the nearest. Somebody is about to send a

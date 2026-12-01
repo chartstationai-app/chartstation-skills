@@ -43,14 +43,19 @@ does not publish is itself information.
 
 ### 1. Look up the broker
 
-1. Read **`references/brokers-index.md`** — one line per broker, with every
-   spelling the data accepts. It is small; read it whenever a broker might
-   be involved.
+1. Read **`references/brokers-index.md`** — every firm on one line, the five
+   scoring criteria, and how to normalise a typed name before matching it.
+   It is small; read it whenever a broker might be involved.
 2. Find the row. Match on any spelling in its **Also typed as** column.
    Readers write Arabic names many ways: أ/إ/ا, ى/ي and ة/ه all vary by
    keyboard and habit, so `اكسنس`, `إكسنس` and `اكسنيس` are one firm.
 3. Read **`references/brokers/<slug>.md`** for that row's full card — the
    entity, the provenance, the terms, and what we could not verify.
+
+`references/brokers.json` holds the same data in one machine-readable file.
+Use it only when you need to scan every row at once — filtering, counting, or
+comparing a field across the whole table. For one broker, or a handful, the
+index plus the individual cards is cheaper and reads better.
 
 **Refusing is part of the job.** If two rows could match, or none clearly
 does, say you do not have that broker. Do not answer about the nearest one.
@@ -112,8 +117,18 @@ The data holds two kinds of row, and conflating them produces bad advice.
 
 Nobody chooses between Al Rajhi Capital and Exness. They choose which market
 they are trading. So when someone asks an open question from Saudi Arabia,
-**ask or infer which they mean** — Saudi shares, or forex and gold — before
-comparing anything.
+work out which they mean — Saudi shares, or forex and gold — before comparing
+anything.
+
+**If the question does not say, and you cannot ask**, do not guess and do not
+cover both at equal length. Open with the fork in two sentences — *"these are
+two different questions: Saudi shares under local supervision, or leveraged
+forex through an entity outside the Kingdom"* — then answer the **shares**
+branch first and briefly, because it is the one with local protection, and
+give the forex branch the fuller treatment, because it is the one where the
+entity question decides whether anyone stands behind the money. Close by
+inviting them to say which they meant. Covering both at full length produces
+an answer nobody finishes reading.
 
 Do not describe either category as weaker than the other. They trade
 different things under different regimes, and each has a real advantage:

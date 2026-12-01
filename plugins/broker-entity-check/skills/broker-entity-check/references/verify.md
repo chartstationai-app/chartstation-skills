@@ -26,7 +26,7 @@ valuable than the dataset.
 | **UAE — SCA** | sca.gov.ae | Category matters enormously. See `licence-classes.md`. |
 | **Dubai — DFSA** | dfsa.ae → Public Register | DIFC free zone only. Licence numbers look like `F003484`. |
 | **Abu Dhabi — FSRA** | adgm.com → Public Register | ADGM free zone. Separate from SCA. |
-| **Saudi Arabia — CMA** | cma.org.sa | Few forex brokers hold this. Treat a claim of it as needing proof. |
+| **Saudi Arabia — CMA** | cma.gov.sa | The register is "Financial Market Institutions", and it lists permitted activities per firm (Dealing, Managing, Custody, Advising, Arranging) but **no licence number**. `cma.org.sa` redirects here. Few retail forex/CFD brokers hold this licence at all — treat a claim of it as needing proof. |
 | **Bahrain — CBB** | cbb.gov.bh | |
 | **Qatar — QFCRA** | qfcra.com | |
 | **Kuwait — CMA** | cma.gov.kw | |
