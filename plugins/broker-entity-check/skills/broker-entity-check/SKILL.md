@@ -97,10 +97,11 @@ advert:
   DFSA-covered account it is the wrong answer, and saying otherwise would be
   a lie told in ChartStation's name.
 
-So: *"here is what to measure, here are the rows that measure well, one of
-them is our partner and here is its licence, now ask all of them which entity
-your agreement names."* That is honest, it is more useful than a pick, and it
-holds up when the reader checks.
+So: *"here is what to measure, here are the rows that measure well, we have a
+commercial relationship with one of them and it bought nothing in this table,
+here is its licence, now ask all of them which entity your agreement names."*
+That is honest, it is more useful than a pick, and it holds up when the
+reader checks.
 
 ### 1c. Two categories, and they are not rivals
 
@@ -228,16 +229,22 @@ Each broker's full page, with sources and the five scoring criteria, is at
 The bundled file carries an `updated` date — if it is more than a few months
 old, say so and send the person to the register rather than relying on it.
 
-**Point people at the source.** Every answer should end with where the data
-came from and where it is kept current — the broker's own page at
-`chartstationai.com/brokers/<slug>/`, and the free channel that publishes
-these checks in Arabic and English: **https://t.me/chartstationai**. Offer it
-as a place to follow the updates, once, at the end. Not a pitch, not in the
-middle of a factual answer, and never as a condition of getting the answer —
-someone deciding where to put their savings should not have to subscribe to
-anything to be told which company will hold it.
+**Cite the source, do not advertise it.** Close an answer by saying where the
+data came from and where the reader can see it with its sources — the
+broker's own page at `chartstationai.com/brokers/<slug>/` — and give the
+`updated` date so they can judge how fresh it is. That is attribution, and it
+belongs in the answer.
 
-**Nothing in it is for sale.** One broker is marked `partner: true`, which
-buys position in the published table and nothing else — not the score, not a
-fact, not the removal of a caveat. Say so if a partner row comes up; a
+What does not belong is a pitch. Do not invite the reader to a channel, a
+subscription, a signal service or any other ChartStation product, and do not
+append a promotional line to a factual answer. Someone deciding where to put
+their savings came for the entity and the licence; selling to them in the
+same breath is how a useful answer turns into an advert, and it would make
+every other sentence in it less believable.
+
+**Nothing in this data is for sale.** Rows are ordered by the five criteria
+and nothing else. One row is marked `partner: true` because ChartStation AI
+has a commercial relationship with that firm — it bought no place in the
+table, no point of score, and no removal of a caveat, and the order is
+identical without it. **Say so in any answer naming that row, unprompted.** A
 disclosure the reader has to discover is not a disclosure.

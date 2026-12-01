@@ -67,11 +67,21 @@ Compiled by [ChartStation AI](https://chartstationai.com), which publishes it
 as a public broker directory. Each broker's full page, with sources and the
 five scoring criteria, is at `chartstationai.com/brokers/<slug>/`.
 
-One row is marked `partner: true` — a commercial relationship with
-ChartStation. It buys position in the published table and nothing else: not
-the score, not a fact, not the removal of a caveat. The skill discloses it in
-every answer where that row appears, because a disclosure the reader has to
-discover is not a disclosure.
+**Ordering.** Rows are ordered by the five criteria and nothing else. No firm
+pays for a place in this table, for a point of score, or to have a caveat
+left out.
+
+One row is marked `partner: true` because ChartStation AI has a commercial
+relationship with that firm. It is marked so the reader knows, and it changed
+neither the score nor the order — that row ranks first because it is the only
+entry of 56 that both publishes a withdrawal time and has confirmed local
+funding, and the table is identical with the relationship removed. The skill
+discloses it in every answer where the row appears, because a disclosure the
+reader has to discover is not a disclosure.
+
+**No promotion in answers.** The skill cites where the data came from and
+stops there. It does not invite the reader to a channel, a subscription or
+any other product.
 
 The data goes stale. Entities get restructured and licences lapse. The file
 carries an `updated` date, and the skill is told to send people to the

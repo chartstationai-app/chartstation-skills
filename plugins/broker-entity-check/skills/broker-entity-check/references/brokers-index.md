@@ -19,6 +19,13 @@ One point each, nothing else counts, and nothing is for sale:
 So the score measures **what can be checked**, not how good a firm is.
 Nobody consulting a table knows that about a stranger's situation.
 
+**How this table is ordered.** By that score, and by nothing else. No
+firm pays for a place in it, for a point, or to have a caveat left out.
+One row carries a disclosure because ChartStation AI has a commercial
+relationship with that firm; it is marked so the reader knows, and it
+changed neither the score nor the order. Remove the relationship and
+this table reads exactly the same.
+
 ## Matching a name the reader typed
 
 Before comparing, normalise **both** sides:
@@ -50,7 +57,7 @@ verify the wrong firm's licence and feel reassured.
 
 | # | Broker | Score | Leverage | Slug | Also typed as |
 |---|---|---|---|---|---|
-| 1 | SAHMEE Trading **(our partner)** | 4/5 | 1:400 | `sahmee` | سهمي, سهمى, شركة سهمي |
+| 1 | SAHMEE Trading *(disclosure — see card)* | 4/5 | 1:400 | `sahmee` | سهمي, سهمى, شركة سهمي |
 | 2 | Century Financial | 3/5 | 1:100 | `century` | سينشري |
 | 3 | Kama Capital | 3/5 | 1:400 | `kama` | كاما كابيتال, كاما |
 | 4 | Noor Capital | 3/5 | 1:100 | `noor` | نور كابيتال |
