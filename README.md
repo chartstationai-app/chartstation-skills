@@ -23,9 +23,13 @@ figure it does not have.
 ### Install
 
 ```bash
-claude plugin marketplace add chartstation-ai/chartstation-skills
+claude plugin marketplace add chartstationai-app/chartstation-app
 claude plugin install broker-entity-check@chartstation
 ```
+
+(The `@chartstation` is the marketplace's own name from
+`.claude-plugin/marketplace.json`, not the repository name — they do not have
+to match.)
 
 Then just ask — "is XM regulated in the UAE?", "هل اكسنس مرخص؟", "they say
 they're FCA regulated and offer 1:500, is that real?"
