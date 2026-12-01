@@ -12,10 +12,11 @@ regulator, a compensation scheme, or nobody at all stands behind the deposit.
 This skill answers the question that actually matters — *which entity, under
 which licence, permitted to do what* — rather than "regulated: yes/no".
 
-It carries entity-level detail on 56 brokers serving the Middle East, in
-Arabic and English, and a verification method that works for any broker in
-any market: the regulator registers, what each licence category permits, and
-the two questions to put to a broker in writing.
+It carries entity-level detail on 64 firms serving the Middle East — 56
+forex/CFD brokers and 8 CMA-authorised Saudi equity firms — in Arabic and
+English, and a verification method that works for any firm in any market:
+the regulator registers, what each licence category permits, and the two
+questions to put to a broker in writing.
 
 What it will not do: call a firm a scam, give trading advice, or invent a
 figure it does not have.
