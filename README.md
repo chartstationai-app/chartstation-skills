@@ -23,7 +23,7 @@ figure it does not have.
 ### Install
 
 ```bash
-claude plugin marketplace add chartstationai-app/chartstation-app
+claude plugin marketplace add chartstationai-app/chartstation-skills
 claude plugin install broker-entity-check@chartstation
 ```
 
