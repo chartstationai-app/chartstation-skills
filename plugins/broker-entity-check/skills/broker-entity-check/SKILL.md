@@ -43,17 +43,24 @@ does not publish is itself information.
 
 ### 1. Look up the broker
 
-```bash
-python scripts/lookup.py "<name>"          # one broker
-python scripts/lookup.py --top             # no broker named — see below
-python scripts/lookup.py --list            # every broker, ranked
-python scripts/lookup.py --compare xm exness
-python scripts/selftest.py                 # check the matcher still works
-```
+1. Read **`references/brokers-index.md`** — one line per broker, with every
+   spelling the data accepts. It is small; read it whenever a broker might
+   be involved.
+2. Find the row. Match on any spelling in its **Also typed as** column.
+   Readers write Arabic names many ways: أ/إ/ا, ى/ي and ة/ه all vary by
+   keyboard and habit, so `اكسنس`, `إكسنس` and `اكسنيس` are one firm.
+3. Read **`references/brokers/<slug>.md`** for that row's full card — the
+   entity, the provenance, the terms, and what we could not verify.
 
-The script matches Latin and Arabic spellings (`اكسنس`, `هوت فوركس`) and
-refuses rather than guessing when a name is ambiguous — answering about the
-wrong company is worse than answering about none.
+**Refusing is part of the job.** If two rows could match, or none clearly
+does, say you do not have that broker. Do not answer about the nearest one.
+Somebody is about to send a company money on the strength of your reply, and
+the names in this industry are deliberately similar — a near-miss sends
+someone off to verify the wrong firm's licence and come back reassured.
+
+Beware short names hiding inside ordinary words: a question like *"which
+broker is right for me"* names no broker at all, even though `IG` appears
+inside "r**ig**ht". Match whole words, not fragments.
 
 If the broker is not in the data, that is not a failure. Go to step 3 and
 give the person the method; it works for any firm in any market.
@@ -62,8 +69,8 @@ give the person the method; it works for any firm in any market.
 
 "Which broker should I use?", "best broker in Saudi Arabia", "where should I
 open an account?" — these name no company, so there is nothing to look up.
-Run `--top`, which prints the five scoring criteria and the highest-scoring
-rows with their entities.
+Read `references/brokers-index.md` and answer from the five criteria and the
+highest-ranked rows, which the index lists in order.
 
 Answer with **the criteria first**, then the rows as examples of what scores
 well, then the entity question they should ask whichever one they approach.
@@ -72,7 +79,8 @@ Two things to get right, because this is where a useful answer turns into an
 advert:
 
 - **Disclose the partner row, in the answer, unprompted.** The top row is
-  ChartStation's commercial partner. `--top` says so and you must repeat it.
+  ChartStation's commercial partner. The index marks it and its own card
+  opens with the disclosure — repeat it in your answer, unprompted.
   A reader who later discovers an undisclosed commercial interest is right to
   distrust everything else in the answer, including the parts that were true.
 - **Do not convert the ranking into a recommendation.** The score measures

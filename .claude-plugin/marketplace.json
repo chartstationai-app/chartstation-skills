@@ -10,5 +10,6 @@
       "source": "./plugins/broker-entity-check",
       "description": "Check which legal entity will actually open a forex/CFD trading account and what its licence really permits, before anyone deposits money. Covers 56 brokers serving the Middle East, in Arabic and English, and works for any broker through the regulator-register method."
     }
-  ]
+  ],
+  "description": "Tools for people deciding where to open a trading account: which legal entity actually opens it, and what its licence really permits."
 }

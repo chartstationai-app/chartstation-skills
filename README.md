@@ -34,20 +34,31 @@ to match.)
 Then just ask — "is XM regulated in the UAE?", "هل اكسنس مرخص؟", "they say
 they're FCA regulated and offer 1:500, is that real?"
 
-### Using the data directly
+### The data
 
-```bash
-python skills/broker-entity-check/scripts/lookup.py "exness"
-python skills/broker-entity-check/scripts/lookup.py "اكسنس"
-python skills/broker-entity-check/scripts/lookup.py --top
-python skills/broker-entity-check/scripts/lookup.py --compare xm exness
-python skills/broker-entity-check/scripts/selftest.py
-```
+Everything is plain Markdown and JSON — no code to run, nothing to install
+beyond the plugin.
 
-The lookup refuses rather than guessing when a name is ambiguous. Answering
-about the wrong company is worse than answering about none: somebody is about
-to send money on the strength of it, and the names in this industry are
-deliberately similar.
+| | |
+|---|---|
+| `references/brokers-index.md` | every broker on one line, with the Arabic spellings each is known by |
+| `references/brokers/<slug>.md` | the full card for one broker |
+| `references/brokers.json` | the same data, machine-readable |
+| `references/verify.md` | regulator registers, and how to search each one |
+| `references/licence-classes.md` | what each licence category actually permits |
+
+The skill is told to refuse rather than guess when a name is ambiguous.
+Answering about the wrong company is worse than answering about none:
+somebody is about to send money on the strength of it, and the names in this
+industry are deliberately similar.
+
+### Two categories, deliberately not ranked together
+
+56 forex/CFD rows are scored out of 5 and ranked. 8 CMA-authorised Saudi
+equity firms are **not** — they trade Tadawul-listed shares under Saudi
+supervision, which is a different product, not a weaker version of one.
+Nobody chooses between Al Rajhi Capital and a CFD broker; they choose which
+market they are trading.
 
 ### Where the data comes from, and what is disclosed
 

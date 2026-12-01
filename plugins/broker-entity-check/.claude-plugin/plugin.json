@@ -1,6 +1,6 @@
 {
   "name": "broker-entity-check",
-  "description": "Check which legal entity will actually open a forex/CFD trading account and what its licence really permits, before anyone deposits money. Covers 56 brokers serving the Middle East, in Arabic and English, and works for any broker through the regulator-register method.",
+  "description": "Check which legal entity will actually open a forex/CFD trading account and what its licence really permits, before anyone deposits money. 64 brokers serving the Middle East - forex/CFD plus CMA-authorised Saudi equity firms - in Arabic and English, and the regulator-register method for any broker not in the data.",
   "version": "1.0.0",
   "author": {
     "name": "ChartStation AI",
@@ -16,5 +16,6 @@
     "trading",
     "arabic",
     "due-diligence"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
